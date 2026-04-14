@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cloud-Based File Storage System - SDG 9</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>☁️ CloudFileStore</h1>
+            <p>Simple File Storage with Version Control | SDG 9: Industry, Innovation &amp; Infrastructure</p>
+        </header>
+
+        <main>
+            <section class="upload-section">
+                <h2>Upload File</h2>
+                <input type="file" id="fileInput" accept="*/*">
+                <button id="uploadBtn">Upload</button>
+                <p id="uploadStatus"></p>
+            </section>
+
+            <section class="files-section">
+                <h2>Stored Files</h2>
+                <ul id="filesList"></ul>
+            </section>
+
+            <section class="version-section" id="versionSection" style="display: none;">
+                <h3>Version History</h3>
+                <ul id="versionsList"></ul>
+                <button id="downloadBtn" disabled>Download Current Version</button>
+                <button id="revertBtn" disabled>Revert to Selected Version</button>
+            </section>
+        </main>
+
+        <footer>
+            <p>Deployed on cloud (Netlify/Vercel) for global access. Features localStorage for persistence (simulates cloud DB).</p>
+        </footer>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
